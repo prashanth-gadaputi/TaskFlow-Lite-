@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TaskFlow Lite</title>
+<link rel="stylesheet" href="styles/main.css" />
+<link rel="stylesheet" href="styles/utilities.css" />
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="background-glow"></div>
+<main class="app-container">
+<!-- HEADER -->
+<header class="app-header">
+<div>
+<h1>TaskFlow Lite</h1>
+<p>Your smart task management workspace</p>
+</div>
+<button id="theme-toggle">
+
+</button>
+</header>
+<!-- TASK FORM -->
+<section class="task-input-section">
+<form id="task-form">
+<input
+type="text"
+id="task-input"
+placeholder="Enter your task..."
+maxlength="60"
+/>
+<button type="submit">
+ Add Task
+</button>
+</form>
+<p id="error-message"></p>
+</section>
+<!-- FILTERS -->
+<section class="filters">
+<button class="filter-btn active" data-filter="all">
+ All
+</button>
+<button class="filter-btn" data-filter="active">
+ Active
+</button>
+<button class="filter-btn" data-filter="completed">
+ Completed
+</button>
+</section>
+<!-- TASK STATS -->
+<section class="stats">
+<div class="stat-card">
+<h3 id="total-tasks">0</h3>
+<p>Total Tasks</p>
+</div>
+<div class="stat-card">
+<h3 id="completed-tasks">0</h3>
+<p>Completed</p>
+</div>
+<div class="stat-card">
+<h3 id="pending-tasks">0</h3>
+<p>Pending</p>
+</div>
+</section>
+<!-- TASK LIST -->
+<section class="task-list-section">
+<ul id="task-list"></ul>
+</section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
